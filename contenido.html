@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Paquetes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <script src="java.js"></script>
+</head>
+
+<body>
+    
+    <div class="back">
+        <div class="menu container">
+            <img src="Logo (2).jpeg" width="70" />
+            <a href="#" class="logo">Paquetes</a>
+            <input type="checkbox" id="menu" />
+            <label for="menu">
+                <img src="Logo (2).jpeg" class="menu-icono" alt="">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="contenido.html">Paquetes</a></li>
+                    <li><a href="defecto.html">contactanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <header>
+        <h1>Bienvenido a QuetzalPlay</h1>
+        <p>Juega, aprende, descubre.</p>
+        <a href="javascript:void(0)" id="btnPaquetes">Descubre Más</a>
+
+
+    </header>
+<section id="paquetes" class="paquetes hidden">
+    <h2>Nuestros Paquetes</h2>
+
+    <div class="paquetes-container">
+        <div class="card">
+            <h3>Paquete 1 · Básico</h3>
+            <p class="precio">$0 – $100 MXN</p>
+            <p>Ideal para estudiantes y público general.</p>
+            <ul>
+                <li>Acceso a QuetzalPlay</li>
+                <li>Juegos educativos</li>
+                <li>Soporte básico</li>
+            </ul>
+            <button class="btn-paquete" data-paquete="basico">Elegir</button>
+        </div>
+
+        <div class="card destacado">
+            <h3>Paquete 2 · Intermedio</h3>
+            <p class="precio">$100 – $1,000 MXN</p>
+            <p>Perfecto para escuelas y docentes.</p>
+            <ul>
+                <li>Todo el Básico</li>
+                <li>Contenido personalizado</li>
+                <li>Actualizaciones periódicas</li>
+            </ul>
+            <button class="btn-paquete" data-paquete="intermedio">Más popular</button>
+        </div>
+
+        <div class="card">
+            <h3>Paquete 3 · Premium</h3>
+            <p class="precio">$1,000 – $2,500 MXN</p>
+            <p>Para empresas e instituciones grandes.</p>
+            <ul>
+                <li>Todo el Intermedio</li>
+                <li>Videojuego personalizado</li>
+                <li>Soporte prioritario</li>
+            </ul>
+            <button class="btn-paquete" data-paquete="premium">Elegir</button>
+        </div>
+    </div>
+</section>
+
+<section id="instalacion" class="hidden">
+    <button class="btn-atras" data-volver="paquetes">⬅ Volver a paquetes</button>
+
+    <h2>Instalación de QuetzalPlay</h2>
+
+    <div class="card">
+        <p><strong>Facilitamos tu acceso mediante plataformas de pago flexibles, eficientes y seguras, adaptadas a tus necesidades.</strong></p>
+
+        <button id="btnPago">Continuar a formas de pago</button>
+    </div>
+</section>
+
+<section id="pago" class="hidden">
+    <button class="btn-atras" data-volver="instalacion">⬅ Volver</button>
+
+    <h2>Formas de Pago</h2>
+    <p>Selecciona una forma de pago.</p>
+
+    <div class="paquetes-container">
+        <div class="card">
+            <h3>💳 Tarjeta</h3>
+            <p>Crédito o débito</p>
+            <button class="btn-pago" data-metodo="tarjeta">Seleccionar</button>
+
+        </div>
+        
+        <div class="card">
+            <h3>🏦 Transferencia</h3>
+            <p>SPEI / Bancaria</p>
+            <button class="btn-pago" data-metodo="transferencia">Seleccionar</button>
+
+        </div>
+        
+        <div class="card">
+            <h3>🪙 Efectivo</h3>
+            <p>Pago en sucursal</p>
+            <button class="btn-pago" data-metodo="efectivo">Seleccionar</button>
+            
+        </div>
+        <p id="estadoPago" style="margin-top:20px;"></p>
+    </div>
+
+</section>
+
+<section id="descarga" class="hidden">
+    <h2>Descargando QuetzalPlay</h2>
+
+    <div class="card">
+        <p id="estadoDescarga">Preparando descarga...</p>
+        <div class="barra">
+            <div id="progreso"></div>
+        </div>
+        <p id="porcentaje">0%</p>
+    </div>
+</section>
+
+
+    <footer>
+        <h6 style="
+        color: #fff;
+        text-align: center;
+        padding: 10px 5px; /* Reduce el espacio */
+        font-size: 12px; /* Tamaño de fuente pequeño */
+        line-height: 1.4;
+    ">&copy; 2026 QuetzalPlay. Todos los derechos reservados.</h6>
+    </footer>
+</body>
+
+</html>
